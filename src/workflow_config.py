@@ -7,14 +7,15 @@ to avoid Temporal workflow sandbox restrictions.
 
 class WorkflowConfig:
     """Configuration constants for workflows - no external dependencies.
-    
+
     NOTE: This config is NOT used for actual Claude API calls.
     The actual model is set in src/investigator/core/config.py (Config class).
     This exists only for Temporal workflow sandbox compatibility.
     """
-    
+
     # Claude API settings (not actually used - see note above)
-    CLAUDE_MODEL = "claude-opus-4-5-20251101"
+    import os as _os
+    CLAUDE_MODEL = _os.getenv("CLAUDE_MODEL", "claude-opus-4-5-20251101")
     MAX_TOKENS = 6000
     
     # Valid Claude model names for validation (4.x models only)
@@ -31,7 +32,7 @@ class WorkflowConfig:
     ]
     
     # Workflow configuration
-    WORKFLOW_CHUNK_SIZE = 8  # Number of sub-workflows to run in parallel 
+    WORKFLOW_CHUNK_SIZE = 16  # Number of sub-workflows to run in parallel (32 vCPUs available)
     WORKFLOW_SLEEP_HOURS = 6  # Hours to sleep between workflow executions
     
     @staticmethod

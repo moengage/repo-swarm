@@ -10,7 +10,7 @@ class RepositoryAnalyzer:
     """Handles repository structure analysis."""
     
     # Maximum depth for directory traversal (0 = root level)
-    MAX_DEPTH = 3
+    MAX_DEPTH = 8
     
     # Directories to always skip
     SKIP_DIRS = {

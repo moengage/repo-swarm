@@ -37,6 +37,15 @@
       "description": "APIs analysis"
     },
     {
+      "name": "api_catalog",
+      "file": "../shared/api_catalog.md",
+      "description": "Comprehensive API catalog with all endpoints",
+      "context": [
+        {"type": "step", "val": "hl_overview"},
+        {"type": "step", "val": "APIs"}
+      ]
+    },
+    {
       "name": "events",
       "file": "../shared/events.md",
       "description": "events analysis"
@@ -49,6 +58,17 @@
         {"type": "step", "val": "hl_overview"},
         {"type": "step", "val": "APIs"},
         {"type": "step", "val": "events"}
+      ]
+    },
+    {
+      "name": "internal_service_mesh",
+      "file": "../shared/internal_service_mesh.md",
+      "description": "Service-to-service dependency mapping",
+      "context": [
+        {"type": "step", "val": "hl_overview"},
+        {"type": "step", "val": "APIs"},
+        {"type": "step", "val": "events"},
+        {"type": "step", "val": "service_dependencies"}
       ]
     },
     {

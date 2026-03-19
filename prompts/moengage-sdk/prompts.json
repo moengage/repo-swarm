@@ -1,0 +1,23 @@
+{
+  "extends": "../base_prompts.json",
+  "additional_prompts": [
+    {
+      "name": "sdk_public_api",
+      "file": "sdk_public_api.md",
+      "description": "SDK public API surface analysis",
+      "context": [
+        {"type": "step", "val": "hl_overview"},
+        {"type": "step", "val": "module_deep_dive"}
+      ]
+    },
+    {
+      "name": "sdk_platform_compat",
+      "file": "sdk_platform_compat.md",
+      "description": "SDK platform compatibility analysis",
+      "context": [
+        {"type": "step", "val": "hl_overview"},
+        {"type": "step", "val": "dependencies"}
+      ]
+    }
+  ]
+}

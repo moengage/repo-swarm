@@ -1,120 +1,1636 @@
 {
-  "default": "https://github.com/ascpixi/is-odd",
-  "_comment": "Available types: generic, backend, frontend, mobile, infra-as-code, libraries",
+  "default": "https://github.com/moengage",
+  "_comment": "Available types: generic, backend, frontend, mobile, infra-as-code, libraries, moengage-sdk",
   "repositories": {
-    "repo-swarm": {
-      "url": "https://github.com/royosherove/repo-swarm",
-      "description": "AI-powered multi-repo architecture discovery platform",
-      "type": "backend"
+    "MoEngage-iOS-SDK": {
+      "url": "https://github.com/moengage/MoEngage-iOS-SDK",
+      "description": "iOS SDK for app integrations",
+      "type": "moengage-sdk"
     },
-    "_comment_react": "=== React Ecosystem (core + state + routing) ===",
-    "react": {
-      "url": "https://github.com/facebook/react",
-      "description": "React core library - the foundation of the React ecosystem",
-      "type": "frontend"
-    },
-    "react-router": {
-      "url": "https://github.com/remix-run/react-router",
-      "description": "Declarative routing for React (depends on React)",
-      "type": "frontend"
-    },
-    "redux-toolkit": {
-      "url": "https://github.com/reduxjs/redux-toolkit",
-      "description": "Official Redux toolset (commonly used with React)",
-      "type": "libraries"
-    },
-    "zustand": {
-      "url": "https://github.com/pmndrs/zustand",
-      "description": "Lightweight state management for React (alternative to Redux)",
-      "type": "libraries"
-    },
-    "_comment_vue": "=== Vue Ecosystem (core + state) ===",
-    "vue": {
-      "url": "https://github.com/vuejs/core",
-      "description": "Vue.js 3 core - progressive JavaScript framework",
-      "type": "frontend"
-    },
-    "pinia": {
-      "url": "https://github.com/vuejs/pinia",
-      "description": "Vue state management (depends on Vue, official replacement for Vuex)",
-      "type": "libraries"
-    },
-    "_comment_nextjs": "=== Next.js / Vercel Ecosystem ===",
-    "nextjs": {
-      "url": "https://github.com/vercel/next.js",
-      "description": "React full-stack framework (depends on React)",
-      "type": "frontend"
-    },
-    "swr": {
-      "url": "https://github.com/vercel/swr",
-      "description": "React data fetching library (commonly used with Next.js)",
-      "type": "libraries"
-    },
-    "ai": {
-      "url": "https://github.com/vercel/ai",
-      "description": "Vercel AI SDK for building AI-powered apps (integrates with Next.js)",
-      "type": "libraries"
-    },
-    "_comment_build": "=== Build Tools (interdependent bundlers) ===",
-    "vite": {
-      "url": "https://github.com/vitejs/vite",
-      "description": "Next-gen frontend build tool (uses esbuild and Rollup internally)",
-      "type": "libraries"
-    },
-    "rollup": {
-      "url": "https://github.com/rollup/rollup",
-      "description": "ES module bundler (Vite uses this for production builds)",
-      "type": "libraries"
-    },
-    "_comment_backend": "=== Node.js Backend Frameworks ===",
-    "express": {
-      "url": "https://github.com/expressjs/express",
-      "description": "Classic Node.js web framework - industry standard",
-      "type": "backend"
-    },
-    "fastify": {
-      "url": "https://github.com/fastify/fastify",
-      "description": "Modern high-performance Node.js web framework",
-      "type": "backend"
-    },
-    "trpc": {
-      "url": "https://github.com/trpc/trpc",
-      "description": "End-to-end typesafe APIs (commonly used with Next.js + Prisma)",
-      "type": "backend"
-    },
-    "_comment_orm": "=== Database / ORM ===",
-    "prisma": {
-      "url": "https://github.com/prisma/prisma",
-      "description": "Type-safe database toolkit and ORM for Node.js",
-      "type": "backend"
-    },
-    "drizzle-orm": {
-      "url": "https://github.com/drizzle-team/drizzle-orm",
-      "description": "TypeScript ORM (alternative to Prisma, lighter weight)",
-      "type": "backend"
-    },
-    "_comment_testing": "=== Testing Frameworks ===",
-    "jest": {
-      "url": "https://github.com/jestjs/jest",
-      "description": "JavaScript testing framework by Meta",
-      "type": "libraries"
-    },
-    "vitest": {
-      "url": "https://github.com/vitest-dev/vitest",
-      "description": "Vite-native testing framework (mirrors Jest API, integrates with Vite)",
-      "type": "libraries"
-    },
-    "_comment_mobile": "=== Mobile ===",
-    "expo": {
-      "url": "https://github.com/expo/expo",
-      "description": "React Native framework and platform (depends on React)",
+    "iOS-SalesDemoApp": {
+      "url": "https://github.com/moengage/iOS-SalesDemoApp",
+      "description": "A demo app which demonstrates the use of MoEngage iOS SDK to track events. The App leverages the Flipkart Affiliate API to get some data and show it.",
       "type": "mobile"
     },
-    "_comment_ai": "=== AI/ML ===",
-    "langchainjs": {
-      "url": "https://github.com/langchain-ai/langchainjs",
-      "description": "LangChain for JavaScript - LLM application framework",
+    "React-Native-Old": {
+      "url": "https://github.com/moengage/React-Native-Old",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "AndroidSalesApp": {
+      "url": "https://github.com/moengage/AndroidSalesApp",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "dw-enhancer": {
+      "url": "https://github.com/moengage/dw-enhancer",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dashboard-reports": {
+      "url": "https://github.com/moengage/dashboard-reports",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "iam-experience-dashboard": {
+      "url": "https://github.com/moengage/iam-experience-dashboard",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "partnerintegration-email-service": {
+      "url": "https://github.com/moengage/partnerintegration-email-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dashboard-template-builder": {
+      "url": "https://github.com/moengage/dashboard-template-builder",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "gateway-sdk": {
+      "url": "https://github.com/moengage/gateway-sdk",
+      "description": "gateway for SDK",
+      "type": "moengage-sdk"
+    },
+    "audience-cz": {
+      "url": "https://github.com/moengage/audience-cz",
+      "description": "commitzen templating repository for Analytics Team",
+      "type": "backend"
+    },
+    "auth-ui": {
+      "url": "https://github.com/moengage/auth-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "iam-policy-builder": {
+      "url": "https://github.com/moengage/iam-policy-builder",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-brewster-service": {
+      "url": "https://github.com/moengage/platform-brewster-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-cicd-test": {
+      "url": "https://github.com/moengage/platform-cicd-test",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moengage-gtm-initialization": {
+      "url": "https://github.com/moengage/moengage-gtm-initialization",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "platform-brewster-frontend": {
+      "url": "https://github.com/moengage/platform-brewster-frontend",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "kubernetes-microservice-deployment-template": {
+      "url": "https://github.com/moengage/kubernetes-microservice-deployment-template",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "flink-cluster-template": {
+      "url": "https://github.com/moengage/flink-cluster-template",
+      "description": "Template for flink cluster",
+      "type": "generic"
+    },
+    "platform-qa-automation": {
+      "url": "https://github.com/moengage/platform-qa-automation",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "segmentation-uis-realtime": {
+      "url": "https://github.com/moengage/segmentation-uis-realtime",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "streamPaaS-template": {
+      "url": "https://github.com/moengage/streamPaaS-template",
+      "description": "streamPaaS Template",
+      "type": "backend"
+    },
+    "test-streampass": {
+      "url": "https://github.com/moengage/test-streampass",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "test-streampass-framework": {
+      "url": "https://github.com/moengage/test-streampass-framework",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "test-streampaas-framework-nilesh": {
+      "url": "https://github.com/moengage/test-streampaas-framework-nilesh",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "eventstore": {
+      "url": "https://github.com/moengage/eventstore",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "test-sp-nilesh": {
+      "url": "https://github.com/moengage/test-sp-nilesh",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "test-spaas-nilesh": {
+      "url": "https://github.com/moengage/test-spaas-nilesh",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-shopify-public-app": {
+      "url": "https://github.com/moengage/moe-shopify-public-app",
+      "description": "Shopify Public App",
+      "type": "generic"
+    },
+    "partnerintegration-spark-jobs": {
+      "url": "https://github.com/moengage/partnerintegration-spark-jobs",
+      "description": "This is to import the Client\u2019s data from SnowFlake to MoEngage.",
+      "type": "backend"
+    },
+    "partnerintegration-inbound-transformer": {
+      "url": "https://github.com/moengage/partnerintegration-inbound-transformer",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "partnerintegration-inbound-publisher": {
+      "url": "https://github.com/moengage/partnerintegration-inbound-publisher",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dw-sdp-events-router": {
+      "url": "https://github.com/moengage/dw-sdp-events-router",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "mparticle-android-integration-moengage": {
+      "url": "https://github.com/moengage/mparticle-android-integration-moengage",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "moengage-gtm-actions": {
+      "url": "https://github.com/moengage/moengage-gtm-actions",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "ios-api-reference": {
+      "url": "https://github.com/moengage/ios-api-reference",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "vault-terraform": {
+      "url": "https://github.com/moengage/vault-terraform",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "ds-gen-ai-service": {
+      "url": "https://github.com/moengage/ds-gen-ai-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "outbound_sla": {
+      "url": "https://github.com/moengage/outbound_sla",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-sftp-file-fetcher-worker": {
+      "url": "https://github.com/moengage/platform-sftp-file-fetcher-worker",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "flows-archival-parquet": {
+      "url": "https://github.com/moengage/flows-archival-parquet",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "partnerintegration-stats-job": {
+      "url": "https://github.com/moengage/partnerintegration-stats-job",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "throttled-emitter": {
+      "url": "https://github.com/moengage/throttled-emitter",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-worker-deployment-utils": {
+      "url": "https://github.com/moengage/campaigns-worker-deployment-utils",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "worker-platform-alert-rule-evaluator": {
+      "url": "https://github.com/moengage/worker-platform-alert-rule-evaluator",
+      "description": "Platform alert rule evaluator worker",
+      "type": "backend"
+    },
+    "airflow-template": {
+      "url": "https://github.com/moengage/airflow-template",
+      "description": "Cookiecutter template for Airflow Cluster",
+      "type": "generic"
+    },
+    "ds-ui": {
+      "url": "https://github.com/moengage/ds-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "partnerintegration-airflow": {
+      "url": "https://github.com/moengage/partnerintegration-airflow",
+      "description": "Everything related to airflow in PI",
+      "type": "backend"
+    },
+    "data-reports-apis": {
+      "url": "https://github.com/moengage/data-reports-apis",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "sdp-proto-consumer": {
+      "url": "https://github.com/moengage/sdp-proto-consumer",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-qms-service": {
+      "url": "https://github.com/moengage/campaigns-qms-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "data-data-apis": {
+      "url": "https://github.com/moengage/data-data-apis",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "analytics-highcharts-server": {
+      "url": "https://github.com/moengage/analytics-highcharts-server",
+      "description": "Repo for highcharts server deployable to generate chart images in the backend",
+      "type": "backend"
+    },
+    "partnerintegration-mds-api": {
+      "url": "https://github.com/moengage/partnerintegration-mds-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Kavach-AR": {
+      "url": "https://github.com/moengage/Kavach-AR",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-brewster-testing": {
+      "url": "https://github.com/moengage/platform-brewster-testing",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-brewstert-testing": {
+      "url": "https://github.com/moengage/platform-brewstert-testing",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "data-airflow-service": {
+      "url": "https://github.com/moengage/data-airflow-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-integration-validation-service": {
+      "url": "https://github.com/moengage/campaigns-integration-validation-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-k8s-testing": {
+      "url": "https://github.com/moengage/platform-k8s-testing",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "platform-mpass-k8s": {
+      "url": "https://github.com/moengage/platform-mpass-k8s",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "qaas_api_commons": {
+      "url": "https://github.com/moengage/qaas_api_commons",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-techila-demo": {
+      "url": "https://github.com/moengage/platform-techila-demo",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-teq-demo": {
+      "url": "https://github.com/moengage/platform-teq-demo",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-techila-demo1": {
+      "url": "https://github.com/moengage/platform-techila-demo1",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "sms-requests-processor": {
+      "url": "https://github.com/moengage/sms-requests-processor",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-sms-callback": {
+      "url": "https://github.com/moengage/campaigns-sms-callback",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "partnerintegration-connected-apps-api": {
+      "url": "https://github.com/moengage/partnerintegration-connected-apps-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "qaas_data_commons": {
+      "url": "https://github.com/moengage/qaas_data_commons",
+      "description": "Payload generation for data ecosystem",
+      "type": "backend"
+    },
+    "fup-violation-detection": {
+      "url": "https://github.com/moengage/fup-violation-detection",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "qaas_jenkins_pipeline": {
+      "url": "https://github.com/moengage/qaas_jenkins_pipeline",
+      "description": "Postman tests are using Freestyle model to create Jenkins jobs which is prone to data loss in account of Jenkins upgrade",
+      "type": "generic"
+    },
+    "MoEngage-Citi-iOS-SDK": {
+      "url": "https://github.com/moengage/MoEngage-Citi-iOS-SDK",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "qa_postman_tests": {
+      "url": "https://github.com/moengage/qa_postman_tests",
+      "description": "Postman collections backed up",
+      "type": "generic"
+    },
+    "MoEngage-Roku-NDK": {
+      "url": "https://github.com/moengage/MoEngage-Roku-NDK",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "IT-Team-Scripts": {
+      "url": "https://github.com/moengage/IT-Team-Scripts",
+      "description": "For storing scripts of various tool like (Okta, Jamf, Intune, Zscaler)",
+      "type": "generic"
+    },
+    "qaas_sdk_commons": {
+      "url": "https://github.com/moengage/qaas_sdk_commons",
+      "description": "SDK interactions are automated here. ",
+      "type": "moengage-sdk"
+    },
+    "partnerintegration-cloud-audience": {
+      "url": "https://github.com/moengage/partnerintegration-cloud-audience",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "webp-microsite": {
+      "url": "https://github.com/moengage/webp-microsite",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "php-utils": {
+      "url": "https://github.com/moengage/php-utils",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "mfe-ui-template": {
+      "url": "https://github.com/moengage/mfe-ui-template",
+      "description": "Use this repo as to get started with new mfe repos",
+      "type": "frontend"
+    },
+    "dpm-ui": {
+      "url": "https://github.com/moengage/dpm-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "React-Native": {
+      "url": "https://github.com/moengage/React-Native",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "data-ui": {
+      "url": "https://github.com/moengage/data-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "sre-cicd-test": {
+      "url": "https://github.com/moengage/sre-cicd-test",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-rconfig-v2": {
+      "url": "https://github.com/moengage/platform-rconfig-v2",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "qaas_ui_commons": {
+      "url": "https://github.com/moengage/qaas_ui_commons",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "flows-experiments": {
+      "url": "https://github.com/moengage/flows-experiments",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "SSP": {
+      "url": "https://github.com/moengage/SSP",
+      "description": "For secops self-service-portal",
+      "type": "backend"
+    },
+    "qaas_campaigns": {
+      "url": "https://github.com/moengage/qaas_campaigns",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "internalworks-internalworks-microservice": {
+      "url": "https://github.com/moengage/internalworks-internalworks-microservice",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dpm-catalog-api": {
+      "url": "https://github.com/moengage/dpm-catalog-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dpm-productmanagement-catalogapi": {
+      "url": "https://github.com/moengage/dpm-productmanagement-catalogapi",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "inform-events-processor": {
+      "url": "https://github.com/moengage/inform-events-processor",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "analyze-ui": {
+      "url": "https://github.com/moengage/analyze-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "quix-service": {
+      "url": "https://github.com/moengage/quix-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moengage-salesforce": {
+      "url": "https://github.com/moengage/moengage-salesforce",
+      "description": "MoEngage Salesforce Integration",
+      "type": "generic"
+    },
+    "ctooffice-sdk-logger": {
+      "url": "https://github.com/moengage/ctooffice-sdk-logger",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "woodpecker-k8s-test": {
+      "url": "https://github.com/moengage/woodpecker-k8s-test",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "data-user-service": {
+      "url": "https://github.com/moengage/data-user-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "automation-event-evaluator": {
+      "url": "https://github.com/moengage/automation-event-evaluator",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "automation-exit-evaluator": {
+      "url": "https://github.com/moengage/automation-exit-evaluator",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-controlcenter": {
+      "url": "https://github.com/moengage/moe-controlcenter",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-controlcenter-ui": {
+      "url": "https://github.com/moengage/moe-controlcenter-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "campaigns-business-metrics": {
+      "url": "https://github.com/moengage/campaigns-business-metrics",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "IW-FE-New": {
+      "url": "https://github.com/moengage/IW-FE-New",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "ssp-ui": {
+      "url": "https://github.com/moengage/ssp-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "partnerintegration-PartnerInbound-API": {
+      "url": "https://github.com/moengage/partnerintegration-PartnerInbound-API",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-logging-service": {
+      "url": "https://github.com/moengage/platform-logging-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "gradle-maven-publish-plugin": {
+      "url": "https://github.com/moengage/gradle-maven-publish-plugin",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-apps-service-ci-test": {
+      "url": "https://github.com/moengage/platform-apps-service-ci-test",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "flink-iceberg": {
+      "url": "https://github.com/moengage/flink-iceberg",
+      "description": "Flink Iceberg POC",
+      "type": "backend"
+    },
+    "moe-k8s": {
+      "url": "https://github.com/moengage/moe-k8s",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "sdk-automation-scripts": {
+      "url": "https://github.com/moengage/sdk-automation-scripts",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "dpm-couponmangement-service": {
+      "url": "https://github.com/moengage/dpm-couponmangement-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dpm-coupon-management": {
+      "url": "https://github.com/moengage/dpm-coupon-management",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "connectedapps-ui": {
+      "url": "https://github.com/moengage/connectedapps-ui",
+      "description": "New MFE Repo for Connected apps channel",
+      "type": "frontend"
+    },
+    "lp-ui": {
+      "url": "https://github.com/moengage/lp-ui",
+      "description": "Landing Pages Micro Frontend",
+      "type": "frontend"
+    },
+    "data-sdp-scripts": {
+      "url": "https://github.com/moengage/data-sdp-scripts",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "partnerintegration-channel-publish-pipeline": {
+      "url": "https://github.com/moengage/partnerintegration-channel-publish-pipeline",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "segmentation-ui": {
+      "url": "https://github.com/moengage/segmentation-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "moengage-sfmc-push-custom-activity": {
+      "url": "https://github.com/moengage/moengage-sfmc-push-custom-activity",
+      "description": "SFMC Integration",
+      "type": "generic"
+    },
+    "dataplatform-airflow": {
+      "url": "https://github.com/moengage/dataplatform-airflow",
+      "description": "Airflow dags of dataplatform",
+      "type": "backend"
+    },
+    "qaas_resiliency_tests": {
+      "url": "https://github.com/moengage/qaas_resiliency_tests",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-sms-core": {
+      "url": "https://github.com/moengage/campaigns-sms-core",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "mparticle-apple-integration-moengage": {
+      "url": "https://github.com/moengage/mparticle-apple-integration-moengage",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "moe-landing-pages": {
+      "url": "https://github.com/moengage/moe-landing-pages",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "automation-flows": {
+      "url": "https://github.com/moengage/automation-flows",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "inapps-sdk-integration-validation-service": {
+      "url": "https://github.com/moengage/inapps-sdk-integration-validation-service",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "ps-dashboard": {
+      "url": "https://github.com/moengage/ps-dashboard",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "intercom-api-gateway": {
+      "url": "https://github.com/moengage/intercom-api-gateway",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "kotlin-multi-platform": {
+      "url": "https://github.com/moengage/kotlin-multi-platform",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "apisix-moe-plugin": {
+      "url": "https://github.com/moengage/apisix-moe-plugin",
+      "description": "MoE Custom Plugin For APISIX using the java plugin runner",
+      "type": "backend"
+    },
+    "iam-metering-service": {
+      "url": "https://github.com/moengage/iam-metering-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-throttling-service": {
+      "url": "https://github.com/moengage/campaigns-throttling-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaign-service": {
+      "url": "https://github.com/moengage/campaign-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-core-converter": {
+      "url": "https://github.com/moengage/campaigns-core-converter",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-core-sdp-converter": {
+      "url": "https://github.com/moengage/campaigns-core-sdp-converter",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "kmm-apple-sdk": {
+      "url": "https://github.com/moengage/kmm-apple-sdk",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "audience-drafts-service": {
+      "url": "https://github.com/moengage/audience-drafts-service",
+      "description": "repository for managing drafts as a service",
+      "type": "backend"
+    },
+    "apple-sdk": {
+      "url": "https://github.com/moengage/apple-sdk",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "flink-s3-logs": {
+      "url": "https://github.com/moengage/flink-s3-logs",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "schema-registry": {
+      "url": "https://github.com/moengage/schema-registry",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "moe-app": {
+      "url": "https://github.com/moengage/moe-app",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "partners-ui": {
+      "url": "https://github.com/moengage/partners-ui",
+      "description": "Partner Integration MFE - App Marketplace & Data Import",
+      "type": "frontend"
+    },
+    "platform-apisix": {
+      "url": "https://github.com/moengage/platform-apisix",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "webp-ui": {
+      "url": "https://github.com/moengage/webp-ui",
+      "description": "Web Personalisation Micro Frontend",
+      "type": "frontend"
+    },
+    "partnerintegration-authserver-api": {
+      "url": "https://github.com/moengage/partnerintegration-authserver-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "audience-permission-service": {
+      "url": "https://github.com/moengage/audience-permission-service",
+      "description": "repository for managing permissions as a service at MoEngage",
+      "type": "backend"
+    },
+    "email-ui": {
+      "url": "https://github.com/moengage/email-ui",
+      "description": "Email channel codebase",
+      "type": "frontend"
+    },
+    "partnerintegration-test-api": {
+      "url": "https://github.com/moengage/partnerintegration-test-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "pii-dc-functions": {
+      "url": "https://github.com/moengage/pii-dc-functions",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "data-java-commons": {
+      "url": "https://github.com/moengage/data-java-commons",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Implementation-automation": {
+      "url": "https://github.com/moengage/Implementation-automation",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "moengage_utilites": {
+      "url": "https://github.com/moengage/moengage_utilites",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "imeplementation-automation": {
+      "url": "https://github.com/moengage/imeplementation-automation",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "Migration-Suites": {
+      "url": "https://github.com/moengage/Migration-Suites",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "opentofu": {
+      "url": "https://github.com/moengage/opentofu",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "pii-aws-lambda-authorizer": {
+      "url": "https://github.com/moengage/pii-aws-lambda-authorizer",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "redis-py": {
+      "url": "https://github.com/moengage/redis-py",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "redis-py-cluster": {
+      "url": "https://github.com/moengage/redis-py-cluster",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "llm-explo-scripts": {
+      "url": "https://github.com/moengage/llm-explo-scripts",
+      "description": "a repo for llm expol efforts",
+      "type": "backend"
+    },
+    "data-loss-sla-tracker": {
+      "url": "https://github.com/moengage/data-loss-sla-tracker",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-push-liveactivity": {
+      "url": "https://github.com/moengage/campaigns-push-liveactivity",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-ai-service": {
+      "url": "https://github.com/moengage/platform-ai-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "qaas_ui_tests": {
+      "url": "https://github.com/moengage/qaas_ui_tests",
+      "description": "UI related testing oracle",
+      "type": "generic"
+    },
+    "inbound-ui": {
+      "url": "https://github.com/moengage/inbound-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "openai-api-service": {
+      "url": "https://github.com/moengage/openai-api-service",
+      "description": "OpenAI-Compatible RESTful APIs for multiple AI systems",
+      "type": "backend"
+    },
+    "campaigns-push-sender": {
+      "url": "https://github.com/moengage/campaigns-push-sender",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "rtdw-user-ingestion": {
+      "url": "https://github.com/moengage/rtdw-user-ingestion",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "flink-mongo-changestream-kafka": {
+      "url": "https://github.com/moengage/flink-mongo-changestream-kafka",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-healthDashboard-service": {
+      "url": "https://github.com/moengage/platform-healthDashboard-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-core-gcg": {
+      "url": "https://github.com/moengage/campaigns-core-gcg",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-outbound-callback": {
+      "url": "https://github.com/moengage/campaigns-outbound-callback",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-healthDashboard-ui": {
+      "url": "https://github.com/moengage/platform-healthDashboard-ui",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "load-testing-rtuis": {
+      "url": "https://github.com/moengage/load-testing-rtuis",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "sherlock-mcp-server": {
+      "url": "https://github.com/moengage/sherlock-mcp-server",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Emirates_Middleware": {
+      "url": "https://github.com/moengage/Emirates_Middleware",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "OmniQuery-Dashboard": {
+      "url": "https://github.com/moengage/OmniQuery-Dashboard",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "changestream-mongo-cdc": {
+      "url": "https://github.com/moengage/changestream-mongo-cdc",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Hackathon-Security-AI": {
+      "url": "https://github.com/moengage/Hackathon-Security-AI",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Engagers": {
+      "url": "https://github.com/moengage/Engagers",
+      "description": "Repo for Hackathon",
+      "type": "generic"
+    },
+    "platform-subashService-subservice": {
+      "url": "https://github.com/moengage/platform-subashService-subservice",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "data-authenticationService-api": {
+      "url": "https://github.com/moengage/data-authenticationService-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-moehacktest-subservice": {
+      "url": "https://github.com/moengage/platform-moehacktest-subservice",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-moehacktestrepo-subservice": {
+      "url": "https://github.com/moengage/platform-moehacktestrepo-subservice",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "MoEngage-MCP": {
+      "url": "https://github.com/moengage/MoEngage-MCP",
+      "description": "MCP Server of MoEngage",
+      "type": "generic"
+    },
+    "automation-load-testing": {
+      "url": "https://github.com/moengage/automation-load-testing",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "qaas_coverage_intelligence": {
+      "url": "https://github.com/moengage/qaas_coverage_intelligence",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-genie": {
+      "url": "https://github.com/moengage/moe-genie",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "wall-e": {
+      "url": "https://github.com/moengage/wall-e",
+      "description": "SRE Managed CLI tool written in Golang to automatate daily mundane tasks",
+      "type": "backend"
+    },
+    "Emirates_Middleware_FE": {
+      "url": "https://github.com/moengage/Emirates_Middleware_FE",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "Emirates-Middleware-FE": {
+      "url": "https://github.com/moengage/Emirates-Middleware-FE",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "burpy-go": {
+      "url": "https://github.com/moengage/burpy-go",
+      "description": "Fiber based REST server to perform SRE tasks, Managed by SRE",
+      "type": "backend"
+    },
+    "segmentation-airflow-platform": {
+      "url": "https://github.com/moengage/segmentation-airflow-platform",
+      "description": "Git Repository to build Segmentation Orchestrator tasks on Platform Airflow.",
+      "type": "backend"
+    },
+    "vtex-app": {
+      "url": "https://github.com/moengage/vtex-app",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "audience-computedtraits-service": {
+      "url": "https://github.com/moengage/audience-computedtraits-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "nomad": {
+      "url": "https://github.com/moengage/nomad",
+      "description": "Workers for Temporal, Managed by SRE",
+      "type": "backend"
+    },
+    "internalworks-campaigndebugger-api": {
+      "url": "https://github.com/moengage/internalworks-campaigndebugger-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moengage-slack-bot": {
+      "url": "https://github.com/moengage/moengage-slack-bot",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "audience-throttling-service": {
+      "url": "https://github.com/moengage/audience-throttling-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moengage-bot": {
+      "url": "https://github.com/moengage/moengage-bot",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "moe-support": {
+      "url": "https://github.com/moengage/moe-support",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-support-agents": {
+      "url": "https://github.com/moengage/moe-support-agents",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dpm-offerings-api": {
+      "url": "https://github.com/moengage/dpm-offerings-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "workbuddy": {
+      "url": "https://github.com/moengage/workbuddy",
+      "description": "Automating trivial engineering team tasks",
+      "type": "backend"
+    },
+    "asg-scaling-agent": {
+      "url": "https://github.com/moengage/asg-scaling-agent",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "inform-ShortTokenService-IosLiveActivity": {
+      "url": "https://github.com/moengage/inform-ShortTokenService-IosLiveActivity",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "flow-assists": {
+      "url": "https://github.com/moengage/flow-assists",
+      "description": "AI in Flows",
+      "type": "backend"
+    },
+    "moengage-salesforce-push-custom-activity": {
+      "url": "https://github.com/moengage/moengage-salesforce-push-custom-activity",
+      "description": "Salesforce Marketing Cloud integration",
+      "type": "generic"
+    },
+    "mobile-sdk-integration-ui": {
+      "url": "https://github.com/moengage/mobile-sdk-integration-ui",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "moengage-salesforce-event-custom-activity": {
+      "url": "https://github.com/moengage/moengage-salesforce-event-custom-activity",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "campaigns-push-monolith": {
+      "url": "https://github.com/moengage/campaigns-push-monolith",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-email-monolith": {
+      "url": "https://github.com/moengage/campaigns-email-monolith",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "yash_scripts": {
+      "url": "https://github.com/moengage/yash_scripts",
+      "description": "repo for Yashwanth to create random scripts",
+      "type": "backend"
+    },
+    "flow-assists-ui": {
+      "url": "https://github.com/moengage/flow-assists-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "moe-airflow-common": {
+      "url": "https://github.com/moengage/moe-airflow-common",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "pi-agents": {
+      "url": "https://github.com/moengage/pi-agents",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "adk-ai-agents": {
+      "url": "https://github.com/moengage/adk-ai-agents",
+      "description": "Google ADK Based AI Agents ",
+      "type": "backend"
+    },
+    "campaigns-automation-seg-event-consumer-service": {
+      "url": "https://github.com/moengage/campaigns-automation-seg-event-consumer-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "internal_static_pages": {
+      "url": "https://github.com/moengage/internal_static_pages",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "moe-genie-extension": {
+      "url": "https://github.com/moengage/moe-genie-extension",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "moe-mcp": {
+      "url": "https://github.com/moengage/moe-mcp",
+      "description": "MCP Server For MoEngage",
+      "type": "backend"
+    },
+    "wazuh-eks": {
+      "url": "https://github.com/moengage/wazuh-eks",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "Cost-Explorer-MCP-Server": {
+      "url": "https://github.com/moengage/Cost-Explorer-MCP-Server",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-support-assist": {
+      "url": "https://github.com/moengage/moe-support-assist",
+      "description": "MoE Assist AI",
+      "type": "generic"
+    },
+    "iam-ui": {
+      "url": "https://github.com/moengage/iam-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "moe-nanostuffs": {
+      "url": "https://github.com/moengage/moe-nanostuffs",
+      "description": "MoE - Nanostuffs - Internal-External collab repository",
+      "type": "generic"
+    },
+    "dashboard-app": {
+      "url": "https://github.com/moengage/dashboard-app",
+      "description": "Dashboard Mobile Application ",
+      "type": "generic"
+    },
+    "dashboard-mobile-app": {
+      "url": "https://github.com/moengage/dashboard-mobile-app",
+      "description": "Dashboard Mobile Application ",
+      "type": "mobile"
+    },
+    "portio-blueprints": {
+      "url": "https://github.com/moengage/portio-blueprints",
+      "description": "Port.io Blueprints for Service Catalog",
+      "type": "generic"
+    },
+    "InApp-AI": {
+      "url": "https://github.com/moengage/InApp-AI",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Migration": {
+      "url": "https://github.com/moengage/Migration",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "MOE-IT-SEAM": {
+      "url": "https://github.com/moengage/MOE-IT-SEAM",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "cp-ansible": {
+      "url": "https://github.com/moengage/cp-ansible",
+      "description": "No description available",
+      "type": "infra-as-code"
+    },
+    "Migration_frontend": {
+      "url": "https://github.com/moengage/Migration_frontend",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "Migration_backend": {
+      "url": "https://github.com/moengage/Migration_backend",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "kt-ravi": {
+      "url": "https://github.com/moengage/kt-ravi",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "gradle-config-plugin": {
+      "url": "https://github.com/moengage/gradle-config-plugin",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-creation-service": {
+      "url": "https://github.com/moengage/campaigns-creation-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "inbound-ui-widget-brizy": {
+      "url": "https://github.com/moengage/inbound-ui-widget-brizy",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "audience-chunk-processor": {
+      "url": "https://github.com/moengage/audience-chunk-processor",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "test-streampass-app": {
+      "url": "https://github.com/moengage/test-streampass-app",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "dpm-AiDecisioning-api": {
+      "url": "https://github.com/moengage/dpm-AiDecisioning-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "debezium-diff-transformation": {
+      "url": "https://github.com/moengage/debezium-diff-transformation",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "debezium-oplogs-diff-transformation": {
+      "url": "https://github.com/moengage/debezium-oplogs-diff-transformation",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "kafka-connect-manager": {
+      "url": "https://github.com/moengage/kafka-connect-manager",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "brandbook": {
+      "url": "https://github.com/moengage/brandbook",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moengage-documentation": {
+      "url": "https://github.com/moengage/moengage-documentation",
+      "description": "This is a repo to maintain moengage public docs ",
+      "type": "generic"
+    },
+    "PodSpecs": {
+      "url": "https://github.com/moengage/PodSpecs",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "apple-plugin-cards": {
+      "url": "https://github.com/moengage/apple-plugin-cards",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "apple-plugin-inbox": {
+      "url": "https://github.com/moengage/apple-plugin-inbox",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "apple-plugin-geofence": {
+      "url": "https://github.com/moengage/apple-plugin-geofence",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-bff-service": {
+      "url": "https://github.com/moengage/moe-bff-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-outbound-push-utilities": {
+      "url": "https://github.com/moengage/campaigns-outbound-push-utilities",
+      "description": "Utility and Scripts used by Campaigns Outbound Push team for daily jobs",
+      "type": "backend"
+    },
+    "Sales-Gainsight-Leads": {
+      "url": "https://github.com/moengage/Sales-Gainsight-Leads",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moe-qa-project": {
+      "url": "https://github.com/moengage/moe-qa-project",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "Avoma-Automation": {
+      "url": "https://github.com/moengage/Avoma-Automation",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "TicketClassificationProject": {
+      "url": "https://github.com/moengage/TicketClassificationProject",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-email-settings-service": {
+      "url": "https://github.com/moengage/campaigns-email-settings-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-emailSettings-service": {
+      "url": "https://github.com/moengage/campaigns-emailSettings-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "sectest": {
+      "url": "https://github.com/moengage/sectest",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "flink-iceberg-cdc": {
+      "url": "https://github.com/moengage/flink-iceberg-cdc",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "dp-flink-iceberg": {
+      "url": "https://github.com/moengage/dp-flink-iceberg",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "demo-repository": {
+      "url": "https://github.com/moengage/demo-repository",
+      "description": "A code repository designed to show the best GitHub has to offer.",
+      "type": "generic"
+    },
+    "webp-brandbook-service": {
+      "url": "https://github.com/moengage/webp-brandbook-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "iam-common-utils": {
+      "url": "https://github.com/moengage/iam-common-utils",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "data-dw-apis": {
+      "url": "https://github.com/moengage/data-dw-apis",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "repo-test": {
+      "url": "https://github.com/moengage/repo-test",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "campaigns-smart-bridge-service-service": {
+      "url": "https://github.com/moengage/campaigns-smart-bridge-service-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-smart-bridge-service": {
+      "url": "https://github.com/moengage/campaigns-smart-bridge-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "ent-repo-test": {
+      "url": "https://github.com/moengage/ent-repo-test",
+      "description": "IT Team test",
+      "type": "generic"
+    },
+    "dash-commons": {
+      "url": "https://github.com/moengage/dash-commons",
+      "description": "Library of MoEngage's Common React Components. replacement of dashboard-commons",
       "type": "libraries"
+    },
+    "BigO-hackathon-backend": {
+      "url": "https://github.com/moengage/BigO-hackathon-backend",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "sherlock-ai-backend": {
+      "url": "https://github.com/moengage/sherlock-ai-backend",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "Stakerholder360": {
+      "url": "https://github.com/moengage/Stakerholder360",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "sdk-wizard-hackathon25": {
+      "url": "https://github.com/moengage/sdk-wizard-hackathon25",
+      "description": "For Hackathon 2025",
+      "type": "moengage-sdk"
+    },
+    "workflow_optimiser": {
+      "url": "https://github.com/moengage/workflow_optimiser",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "TAM": {
+      "url": "https://github.com/moengage/TAM",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "TAM_TEST": {
+      "url": "https://github.com/moengage/TAM_TEST",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "TAM_ECOM": {
+      "url": "https://github.com/moengage/TAM_ECOM",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "TAM_UTILITIES": {
+      "url": "https://github.com/moengage/TAM_UTILITIES",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "apple-sdk-ghsa-hcc6-566g-5h63": {
+      "url": "https://github.com/moengage/apple-sdk-ghsa-hcc6-566g-5h63",
+      "description": "No description available",
+      "type": "moengage-sdk"
+    },
+    "query-load-tester": {
+      "url": "https://github.com/moengage/query-load-tester",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "webpv1-ui": {
+      "url": "https://github.com/moengage/webpv1-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "campaigns-fup-qms": {
+      "url": "https://github.com/moengage/campaigns-fup-qms",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-fup-qms": {
+      "url": "https://github.com/moengage/platform-fup-qms",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "debezium-oplogs-legacy-transformation": {
+      "url": "https://github.com/moengage/debezium-oplogs-legacy-transformation",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "moengage-mcp-server": {
+      "url": "https://github.com/moengage/moengage-mcp-server",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "moenagge-ios-experiments": {
+      "url": "https://github.com/moengage/moenagge-ios-experiments",
+      "description": "No description available",
+      "type": "mobile"
+    },
+    "debezium-streams-oplogs-transformation": {
+      "url": "https://github.com/moengage/debezium-streams-oplogs-transformation",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "salesforce-codebase-product": {
+      "url": "https://github.com/moengage/salesforce-codebase-product",
+      "description": "This is the repo created #SR-26789",
+      "type": "generic"
+    },
+    "MoE-Support-Analysis": {
+      "url": "https://github.com/moengage/MoE-Support-Analysis",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "anomaly-detection": {
+      "url": "https://github.com/moengage/anomaly-detection",
+      "description": "Anomaly detection service",
+      "type": "backend"
+    },
+    "inbound-debugger": {
+      "url": "https://github.com/moengage/inbound-debugger",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "github-workflows": {
+      "url": "https://github.com/moengage/github-workflows",
+      "description": "Centralised repository for Github Workflows",
+      "type": "generic"
+    },
+    "testrepoit": {
+      "url": "https://github.com/moengage/testrepoit",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "push-ui": {
+      "url": "https://github.com/moengage/push-ui",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "profile-ai": {
+      "url": "https://github.com/moengage/profile-ai",
+      "description": "Repo to create profile intelligence for end users of our customers.",
+      "type": "backend"
+    },
+    "ESPs-Detector-Frontend": {
+      "url": "https://github.com/moengage/ESPs-Detector-Frontend",
+      "description": "No description available",
+      "type": "frontend"
+    },
+    "campaigns-support-agent": {
+      "url": "https://github.com/moengage/campaigns-support-agent",
+      "description": "This is used for slack-support-agent",
+      "type": "backend"
+    },
+    "iam-oidc-provider": {
+      "url": "https://github.com/moengage/iam-oidc-provider",
+      "description": "a layer that will transform the dashboard JWT to oidc compatible JWT that can be called by agent core gateway.",
+      "type": "backend"
+    },
+    "moengage-architecture-hub": {
+      "url": "https://github.com/moengage/moengage-architecture-hub",
+      "description": "Architecture documentation hub - auto-generated by RepoSwarm",
+      "type": "generic"
+    },
+    "inapp-html-ai-evals": {
+      "url": "https://github.com/moengage/inapp-html-ai-evals",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-quotaevaluator-service": {
+      "url": "https://github.com/moengage/platform-quotaevaluator-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "platform-quotaconfig-service": {
+      "url": "https://github.com/moengage/platform-quotaconfig-service",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "segmentation-uis-api": {
+      "url": "https://github.com/moengage/segmentation-uis-api",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-stats-cstats": {
+      "url": "https://github.com/moengage/campaigns-stats-cstats",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "segmentation-agents": {
+      "url": "https://github.com/moengage/segmentation-agents",
+      "description": "Repo to host segmentation agents and mcp server and it's tools",
+      "type": "backend"
+    },
+    "campaigns-inappv3-meta-sync": {
+      "url": "https://github.com/moengage/campaigns-inappv3-meta-sync",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "campaigns-inappv3-metasync": {
+      "url": "https://github.com/moengage/campaigns-inappv3-metasync",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "skills": {
+      "url": "https://github.com/moengage/skills",
+      "description": "skills for agentic ai",
+      "type": "backend"
+    },
+    "web-sdk-assist": {
+      "url": "https://github.com/moengage/web-sdk-assist",
+      "description": "A plugin which integrates into any website and reports Web SDK related errors, data and user tracking info, campaign related info, etc. The plugin proactively reports serviceworker/ web push related issues, unhandled and handled SDK errors, browser storage clear alerts, etc. ",
+      "type": "moengage-sdk"
+    },
+    "moe-ssh": {
+      "url": "https://github.com/moengage/moe-ssh",
+      "description": "A CLI tool for MoEngage engineers to automate SSH into internal servers",
+      "type": "generic"
+    },
+    "campaigns-outbound-settings": {
+      "url": "https://github.com/moengage/campaigns-outbound-settings",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "AgentForge": {
+      "url": "https://github.com/moengage/AgentForge",
+      "description": "platform to build Agents, test and maintain agents.",
+      "type": "generic"
+    },
+    "moengage-agent": {
+      "url": "https://github.com/moengage/moengage-agent",
+      "description": "main agent for entire moengage capability orchestration",
+      "type": "backend"
+    },
+    "sre-cli": {
+      "url": "https://github.com/moengage/sre-cli",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "sre-support-cli": {
+      "url": "https://github.com/moengage/sre-support-cli",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "sre-workspace": {
+      "url": "https://github.com/moengage/sre-workspace",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "sre-mcp": {
+      "url": "https://github.com/moengage/sre-mcp",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "sre-scripts": {
+      "url": "https://github.com/moengage/sre-scripts",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "Moelnir": {
+      "url": "https://github.com/moengage/Moelnir",
+      "description": "No description available",
+      "type": "generic"
+    },
+    "campaigns-core-figmaAutomation": {
+      "url": "https://github.com/moengage/campaigns-core-figmaAutomation",
+      "description": "No description available",
+      "type": "backend"
+    },
+    "astra": {
+      "url": "https://github.com/moengage/astra",
+      "description": "Campaigns-Automation",
+      "type": "generic"
+    },
+    "AgentSettings": {
+      "url": "https://github.com/moengage/AgentSettings",
+      "description": "all the settings related to agents are stored here.",
+      "type": "generic"
+    },
+    "ml-ai-ds-captain": {
+      "url": "https://github.com/moengage/ml-ai-ds-captain",
+      "description": "No description available",
+      "type": "generic"
     }
   }
 }

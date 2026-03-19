@@ -254,6 +254,7 @@ async def main():
             task_queue=config['task_queue'],
             workflows=[InvestigateReposWorkflow, InvestigateSingleRepoWorkflow],
             activities=all_activities,
+            max_cached_workflows=50,
         )
         logger.info("✓ Worker instance created successfully!")
         

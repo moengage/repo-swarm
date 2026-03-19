@@ -227,6 +227,42 @@
       }
     },
     {
+      "type": "moengage-sdk",
+      "prompt_dir": "moengage-sdk",
+      "description": "MoEngage SDK repositories (Android, iOS, Web, Flutter, React Native)",
+      "detection_patterns": {
+        "files": [
+          "*.podspec",
+          "*.aar",
+          "pubspec.yaml",
+          "MoEngage*.kt",
+          "MoEngage*.swift",
+          "MoEngage*.java",
+          "build.gradle",
+          "Package.swift"
+        ],
+        "directories": [
+          "sdk/",
+          "core/",
+          "moengage/",
+          "MoEngage/",
+          "platforms/",
+          "android/",
+          "ios/"
+        ],
+        "keywords": [
+          "moengage",
+          "MoEngage",
+          "sdk",
+          "SDK",
+          "trackEvent",
+          "pushToken",
+          "inApp",
+          "geofence"
+        ]
+      }
+    },
+    {
       "type": "generic",
       "prompt_dir": "generic",
       "description": "Generic repository analysis (fallback)",
@@ -236,7 +272,7 @@
     }
   ],
   "detection_strategy": {
-    "priority_order": ["infra-as-code", "libraries", "frontend", "backend", "generic"],
+    "priority_order": ["infra-as-code", "moengage-sdk", "libraries", "frontend", "backend", "generic"],
     "min_confidence_score": 0.15,
     "scoring_weights": {
       "files": 0.5,

@@ -18,15 +18,20 @@ async def update_repos_list() -> dict:
     """
     Update the repos.json file by running the update_repos.py script.
     This fetches the latest repositories from the organization and updates the list.
-    
+
     Returns:
         Dictionary containing the update status and summary
     """
     import subprocess
     import json
-    
+
+    # MOENGAGE PILOT: Skip auto-update to preserve curated repos.json
+    if os.getenv("SKIP_REPOS_UPDATE", "").lower() in ("true", "1", "yes"):
+        activity.logger.info("Skipping repository list update (SKIP_REPOS_UPDATE=true)")
+        return {"status": "skipped", "message": "Skipped - using curated repos.json"}
+
     activity.logger.info("Starting repository list update")
-    
+
     try:
         # Get the path to the update_repos.py script
         script_path = os.path.join(
@@ -319,7 +324,7 @@ async def save_to_arch_hub(arch_files: list) -> dict:
                 pass
             
             # Push changes using GitRepositoryManager
-            push_result = git_manager.push_with_authentication(repo_dir, "main")
+            push_result = git_manager.push_with_authentication(repo_dir, "master")
             
             if push_result["status"] != "success":
                 raise Exception(push_result["message"])

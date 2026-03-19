@@ -403,6 +403,12 @@ def main():
             skipped_from_cache += 1
             continue
         
+        # Check if fork
+        if repo.get("fork", False):
+            new_skips[repo_name] = "fork"
+            print(f"   - Skipping {repo_name} (fork)")
+            continue
+
         # Check if archived
         if repo.get("archived", False):
             new_skips[repo_name] = "archived"
